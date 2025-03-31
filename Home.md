@@ -1,1 +1,1 @@
-miraheze wiki:
+[miraheze wiki](https://unitricks.miraheze.org/wiki/Main_Page)
